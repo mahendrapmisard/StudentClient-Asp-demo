@@ -25,13 +25,22 @@ namespace StudentClient.Controllers
             //var data = new List<string>() { "mahendra", "misard" };
             //var request = HttpContext.Request;
 
-            HttpClient client = new HttpClient();
-           var result = await client.GetAsync("https://localhost:7083/api/students/GetAllStudents");
+           // HttpClient client = new HttpClient();
+           //var result = await client.GetAsync("https://localhost:7083/api/students/GetAllStudents");
             
-            var httpcontent = result.Content;
+           // var httpcontent = result.Content;
 
-            string result2 = await httpcontent.ReadAsStringAsync();
-            return Content(result2,"application/json");
+           // string result2 = await httpcontent.ReadAsStringAsync();
+            //return Content(result2,"application/json");
+
+            List<string> data = new List<string>
+            {
+                "mahendra",
+                "madan",
+                "pujitha"
+            };
+
+            return Ok(data);
         }
     }
 }
