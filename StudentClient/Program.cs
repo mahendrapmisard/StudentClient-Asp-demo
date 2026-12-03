@@ -55,6 +55,8 @@ app.MapOpenApi();
 
 app.UseHttpsRedirection();
 
+app.Logger.LogInformation("application started and completed building program");
+
 app.UseAuthorization();
 
 app.MapControllers();
